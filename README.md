@@ -9,7 +9,7 @@ A lightweight companion launcher for **Roblox** on Windows: starts the client, a
 ## Features
 
 - **Automatic client discovery** — saved path, registry, running processes and standard folders.
-- **8 performance tweaks**: No Textures, Prefer Vulkan, Minimal Lighting & Shadows, Manual Alt+Enter, Disable Grass, High Priority, Disable MSAA, Clear Cache.
+- **8 performance tweaks**: No Textures, Prefer Direct3D 11, Minimal Lighting & Shadows, Manual Alt+Enter, Disable Grass, High Priority, Disable MSAA, Clear Cache.
 - **FPS Unlocker** — Default / 120 / 144 / 240 / 360 / 999.
 - **Custom Roblox fonts** with preview.
 - **6 color themes** plus a custom HEX color.
