@@ -9,7 +9,7 @@
 ## Возможности
 
 - **Автопоиск клиента Roblox** — сохранённый путь, реестр, запущенные процессы и стандартные каталоги.
-- **8 твиков производительности**: No Textures, Prefer Direct3D 11, Minimal Lighting & Shadows, Manual Alt+Enter, Disable Grass, High Priority, Disable MSAA, Clear Cache.
+- **8 твиков производительности**: No Textures, Prefer Direct3D 11, Minimal Lighting & Shadows, Disable Post-Processing, Disable Grass, High Priority, Disable MSAA, Clear Cache.
 - **FPS Unlocker** — снятие ограничения кадров: Default / 120 / 144 / 240 / 360 / 999.
 - **Кастомные шрифты Roblox** с предпросмотром.
 - **6 цветовых тем** и свой цвет по HEX.
