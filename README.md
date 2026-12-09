@@ -1,7 +1,5 @@
 # VXLauncher
 
-[Русская версия](README.md)
-
 A lightweight companion launcher for **Roblox** on Windows: starts the client, applies FastFlag performance tweaks, unlocks the frame rate and customizes fonts, cursors and colors.
 
 ![VXLauncher modifications screen](docs/mods-tweaks.png)
