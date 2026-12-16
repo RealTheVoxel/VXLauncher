@@ -3,14 +3,7 @@
 # ⚡ VXLauncher
 **Lightweight, Stealth & FPS-Focused Roblox Bootstrapper for Windows**
 
-[![Version](https://shields.io)](https://github.com)
-[![Platform](https://shields.io)](https://github.com)
-[![Framework](https://shields.io)](https://microsoft.com)
-[![License](https://shields.io)](#%EF%B8%8F-safety--anti-cheat-compliance)
-
 *Built for maximum framerate, low input lag, clean customization, and zero bloat.*
-
-[⬇️ **Download Latest Release (v1.2.1)**](https://github.com) • [🐛 **Report a Bug**](https://github.com)
 
 </div>
 
@@ -62,7 +55,7 @@
 
 ## 📦 Installation & Quick Start
 
-1. Go to the [**Releases**](https://github.com) page and download **`VXLauncher-v1.2.1-win-x64.zip`**.
+1. Go to the **Releases** section on the right and download **`VXLauncher-v1.2.1-win-x64.zip`**.
 2. Extract **`VXLauncher.exe`** into any folder on your PC (no `.NET` installation required — fully self-contained single executable).
 3. Run **`VXLauncher.exe`**, toggle your preferred tweaks, and click **Launch Roblox** (or click **Play** on the Roblox website).
 
@@ -81,7 +74,7 @@ VXLauncher is **100% safe** to use on your main Roblox account:
 
 ## 🛠️ Building from Source
 
-* **Requirements:** Windows 10/11 (x64) & [.NET 8.0 SDK](https://microsoft.com)
+* **Requirements:** Windows 10/11 (x64) & .NET 8.0 SDK
 * **Build Single-File Release:**
   ```bash
   dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true
@@ -90,5 +83,5 @@ VXLauncher is **100% safe** to use on your main Roblox account:
 ---
 
 <div align="center">
-Made with ⚡ by <a href="https://github.com">RealTheVoxel</a>
+Made with ⚡ by **RealTheVoxel**
 </div>
